@@ -1,6 +1,6 @@
 It is recorded after the version '3.1.0' (and 'Pre' versions may not work well).
 
-This page will be wrote in Chinese.
+This page will be wrote in Chinese. You can find the English version on other websites where the plugin is published.
 
 3.1.1_Pre
 - 可能支持更低版本。
