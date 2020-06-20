@@ -1,3 +1,5 @@
+The next pages should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
+
 The main function of this plug-in is to designate certain worlds as controlled worlds, which will not be accessible unless one have corresponding permissions.
 
 If you are trying to teleport to a controlled world, you will receive a message:
@@ -11,5 +13,3 @@ By using this plugin, you can solve those problems: 
 - When a world is going to be reset, how to teleport out the players in that world?
 - How can I create a "VIP world".
 - And more...
-
-The next pages should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
