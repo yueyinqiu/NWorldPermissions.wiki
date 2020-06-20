@@ -1,9 +1,9 @@
 The main function of this plug-in is to designate certain worlds as controlled worlds, which will not be accessible unless one have corresponding permissions.
 
 If you are trying to teleport to a controlled world, you will receive a message:
-![](https://i.postimg.cc/DfNc0b00/image.png)
+![](https://i.postimg.cc/DfNc0b00/image.png)  
 And if you have a permission "nworldpermissions.forfreeto.<world_name>":
-![](https://i.postimg.cc/gcxTgp6w/image-1.png)
+![](https://i.postimg.cc/gcxTgp6w/image-1.png)  
 The messages are customizable. And this plugin provides the ability to teleport out the players (including the offline ones) in the world.
 
 By using this plugin, you can solve those problems: 
