@@ -35,6 +35,6 @@ This page will be wrote in Chinese.
 - 自动检查更新；
 - 完善 plugin.yml ；
 - 将原来的出现 Exception 时的 warning 改为 printStackTrace ；
-- 在 messages.yml 损坏时，将不再给玩家提示，转而记录一个 server ；
+- 在 messages.yml 损坏时，将不再给玩家提示，转而记录一个 severe ；
 - 可以通过设置 messages.yml 中的某项为空串，指定其不提示消息（原来可能会有一个空行？）；
 - 发现了一个 bug ，并修复了。
