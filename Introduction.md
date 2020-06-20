@@ -11,3 +11,5 @@ By using this plugin, you can solve those problems: 
 - When a world is going to be reset, how to teleport out the players in that world?
 - How can I create a "VIP world".
 - And more...
+
+The next pages should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
