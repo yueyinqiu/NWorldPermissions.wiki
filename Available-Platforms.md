@@ -1,3 +1,5 @@
+The next pages should be [Commands and Permissions](https://github.com/yueyinqiu/NWorldPermissions/wiki/Commands-and-Permissions).
+
 The package is built on bukkit-1.15.2-R0.1-20200606.093523-114 with java1.8.0_181. And in theory, lower versions are supported.
 
 These versions have been tested by users (so it may not be credible):
