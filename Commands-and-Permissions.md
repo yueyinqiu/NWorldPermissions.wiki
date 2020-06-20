@@ -1,4 +1,4 @@
-In the latest version, issue '/wp' to can get all, so I'm not willing to put it here.
+In the latest version, issue '/wp' can get all, so I'm not willing to put it here.
 
 The only permissions you can't find in the hints is 'nworldpermissions.forfreeto.<world_name>'. It will give a player the access to a controlled world.
 
