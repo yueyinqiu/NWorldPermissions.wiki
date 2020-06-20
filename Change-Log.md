@@ -31,7 +31,7 @@ This page will be wrote in Chinese.
 4.0.1
 - 修正 messages.yml ，并提供简中版本。
 
-即将到来
+4.0.2
 - 自动检查更新；
 - 完善 plugin.yml ；
 - 将原来的出现 Exception 时的 warning 改为 printStackTrace ；
