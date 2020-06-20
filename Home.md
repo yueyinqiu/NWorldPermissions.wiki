@@ -1,5 +1,7 @@
 Welcome to the NWorldPermissions wiki!
 
+A strange power stopping players being teleported to a world.
+
 ### To use the wiki:
 You may start from the [Introduction page](https://github.com/yueyinqiu/NWorldPermissions/wiki/Introduction).
 
