@@ -1,4 +1,4 @@
-The next pages should be [Change Log](https://github.com/yueyinqiu/NWorldPermissions/wiki/Change-Log).
+The next page should be [Change Log](https://github.com/yueyinqiu/NWorldPermissions/wiki/Change-Log).
 
 In the latest version, issue '/wp' can get all, so I'm not willing to put it here.
 
