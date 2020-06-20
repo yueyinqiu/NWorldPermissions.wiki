@@ -1,4 +1,4 @@
-The next pages should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
+The next page should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
 
 The main function of this plug-in is to designate certain worlds as controlled worlds, which will not be accessible unless one have corresponding permissions.
 
