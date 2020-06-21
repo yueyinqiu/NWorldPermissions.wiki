@@ -36,4 +36,5 @@ You can also test it through these steps:
 27. Cancel your operator identity;
 28. Issue '/wp config', '/wp marks', '/wp tp' and '/wp reload'. Are they unavailable?
 29. Get the permissions as '/wp' shows, issue them again. Are they available now?
+
 If all the answers are 'yes', your version is fully supported, please tell me; If not, you can also tell me with the details, I may modify the plugin to be compatible with them.
