@@ -31,13 +31,4 @@ This page will be wrote in Chinese. You can find the English version in [RELEASE
 4.0.1
 - 修正 messages.yml ，并提供简中版本。
 
-4.0.2
-- 自动检查更新；
-- 完善 plugin.yml ；
-- 将原来的出现 Exception 时的 warning 改为 printStackTrace ；
-- 在 messages.yml 损坏时，将不再给玩家提示，转而记录一个 severe ；
-- 可以通过设置 messages.yml 中的某项为空串，指定其不提示消息（原来会有一个空行）；
-- 发现了一个 bug ，并修复了。
-
-即将到来
--  messages.yml 错误提示修正。
+The change log is stopped here and will be moved to RELEASES.
