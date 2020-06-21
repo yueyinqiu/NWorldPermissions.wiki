@@ -14,4 +14,4 @@ By using this plugin, you can solve those problems: 
 - How can I create a "VIP world".
 - And more...
 
-Don't know where to download the plugin? Visit [Download](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download).
+Don't know where to download the plugin? Visit [Download Methods](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download-Methods).
