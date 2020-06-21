@@ -13,3 +13,5 @@ By using this plugin, you can solve those problems: 
 - When a world is going to be reset, how to teleport out the players in that world?
 - How can I create a "VIP world".
 - And more...
+
+You don't know where to download the plugin? Visit [Download](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download).
