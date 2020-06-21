@@ -1,4 +1,4 @@
-You can check its availability through these steps: 
+You can check the plugin's availability through these steps: 
 1. Get the operator identity;
 2. Edit the file 'messages.yml' through a text editor;
 3. Issue '/wp reload messages'. Is it available?
