@@ -7,6 +7,6 @@ You may start from [Introduction](https://github.com/yueyinqiu/NWorldPermissions
 
 ### To download the plugin:
 - https://github.com/yueyinqiu/NWorldPermissions/releases _<-Recommended_
-- https://pan.baidu.com/s/1spKMlyodOXS13Nz8sE3V-g (ssc3) _<- No More Updates_
+- https://pan.baidu.com/s/1spKMlyodOXS13Nz8sE3V-g (ssc3) _<-Obsoleted_
 - https://dev.bukkit.org/projects/nworldpermissions
 - https://www.spigotmc.org/resources/nworldpermissions.80417/
