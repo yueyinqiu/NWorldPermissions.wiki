@@ -7,7 +7,7 @@ Main pages (You might read on them in turn):
 - [Commands and Permissions](https://github.com/yueyinqiu/NWorldPermissions/wiki/Commands-and-Permissions)
 - [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker)
 
-More (They will be linked in main pages):
+More (Most of them is linked in main pages):
 - [Availability Check](https://github.com/yueyinqiu/NWorldPermissions/wiki/Availability-Check)
 - [Coming Features](https://github.com/yueyinqiu/NWorldPermissions/wiki/Coming-Features)
 - [Download](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download)
