@@ -31,4 +31,4 @@ This page will be wrote in Chinese. You can find the English version in [RELEASE
 4.0.1
 - 修正 messages.yml ，并提供简中版本。
 
-The change log is stopped here and will be moved to RELEASES.
+The change log ends here and will be moved to RELEASES.
