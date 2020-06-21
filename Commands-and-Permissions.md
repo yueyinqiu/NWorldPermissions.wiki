@@ -1,4 +1,4 @@
-The next page should be [Change Log](https://github.com/yueyinqiu/NWorldPermissions/wiki/Change-Log).
+The next page should be [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker).
 
 In the latest version, issue '/wp' can get all, so I'm not willing to put it here.
 
