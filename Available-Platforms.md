@@ -6,4 +6,4 @@ These versions have been tested by users (so it may not be credible):
 - On 1.12.2(Mohist) Tested version(s)：3.1.1(3.1.1_Pre)
 - On 1.15.2(Paper/Spigot) Tested version(s)：1.0, 1.1, 2.0.0, 2.0.1, 2.0.2, 2.0.3, 3.0.0, 3.1.0, 3.1.1, 4.0.0, 4.0.1, 4.0.2
 
-If your game version isn't among them. You can visit [Availability Check](https://github.com/yueyinqiu/NWorldPermissions/wiki/Availability-Check) and test it by yourself. Don't forget to tell me your result.
+If your game version isn't among them. You can follow [Availability Check](https://github.com/yueyinqiu/NWorldPermissions/wiki/Availability-Check) and test it by yourself. Don't forget to tell me your result.
