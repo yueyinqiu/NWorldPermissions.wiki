@@ -4,6 +4,8 @@ In the latest version, issue '/wp' can get all, so I'm not willing to put it her
 
 The only permissions you can't find in the hints is 'nworldpermissions.forfreeto.<world_name>'. It will give a player the access to a controlled world.
 
-In previous versions, the permissions might be this: nworldpermissions.toworld.<world_name>
+If you still don't know how to use the plugin, follow the [Availability Check](https://github.com/yueyinqiu/NWorldPermissions/wiki/Availability-Check).
 
-And in previous versions, the permissions 'nworldpermissions.reload' or 'nworldpermissions.admin' will decide whether you can use the commands or not.
+> In previous versions, the permissions might be this: nworldpermissions.toworld.<world_name>
+
+> And in previous versions, the permissions 'nworldpermissions.reload' or 'nworldpermissions.admin' will decide whether you can use the commands or not.
