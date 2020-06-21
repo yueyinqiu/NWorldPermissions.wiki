@@ -29,4 +29,4 @@ You can check its availability through these steps:
 28. Issue '/wp config', '/wp marks', '/wp tp' and '/wp reload'. Are they unavailable?
 29. Get the permissions as '/wp' shows, issue them again. Are they available now?
 
-If all the answers are 'yes', your game version is fully supported, and please tell me that I can add it to the document; If not, you can also contact me and give me some details, that I may modify the plugin to be compatible with them.
+If all the answers are 'yes', your game version is fully supported, and please tell me that I can add it to the document; If not, you can also contact me and give me some details, that I may modify the plugin to be compatible with your version.
