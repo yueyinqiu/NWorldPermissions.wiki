@@ -1,6 +1,4 @@
-Welcome to the NWorldPermissions wiki!
-
-A strange power stopping players being teleported to a world.
+NWorldPermissions - A strange power stopping players being teleported to a world.
 
 ### To read the wiki:
 You may start from [Introduction](https://github.com/yueyinqiu/NWorldPermissions/wiki/Introduction).
