@@ -10,9 +10,3 @@ Body (Read on in turn):
 Appendices (Not need to read):
 - [Availability Check](https://github.com/yueyinqiu/NWorldPermissions/wiki/Availability-Check)
 - [Coming Features](https://github.com/yueyinqiu/NWorldPermissions/wiki/Coming-Features)
-
-### To download the plugin:
-- [https://github.com/yueyinqiu/NWorldPermissions/releases](https://github.com/yueyinqiu/NWorldPermissions/releases) _<-Recommended_
-- [https://www.spigotmc.org/resources/nworldpermissions.80417/](https://www.spigotmc.org/resources/nworldpermissions.80417/)
-- [https://dev.bukkit.org/projects/nworldpermissions](https://dev.bukkit.org/projects/nworldpermissions) _<-Unavailable_
-- [https://pan.baidu.com/s/1spKMlyodOXS13Nz8sE3V-g](https://pan.baidu.com/s/1spKMlyodOXS13Nz8sE3V-g) (ssc3) _<-Obsoleted_
