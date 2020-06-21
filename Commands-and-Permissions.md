@@ -7,5 +7,5 @@ The only permissions you can't find in the hints is 'nworldpermissions.forfreeto
 If you still don't know how to use the plugin, follow the [Availability Check](https://github.com/yueyinqiu/NWorldPermissions/wiki/Availability-Check).
 
 > In previous versions, the permissions might be this: nworldpermissions.toworld.<world_name>
-
+> 
 > And in previous versions, the permissions 'nworldpermissions.reload' or 'nworldpermissions.admin' will decide whether you can use the commands or not.
