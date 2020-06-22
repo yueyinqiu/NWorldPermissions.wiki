@@ -9,5 +9,4 @@ Main pages (You might read on them in turn):
 
 More (Most of them is linked in main pages):
 - [Availability Check](https://github.com/yueyinqiu/NWorldPermissions/wiki/Availability-Check)
-- [Coming Features](https://github.com/yueyinqiu/NWorldPermissions/wiki/Coming-Features)
 - [Download Methods](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download-Methods)
