@@ -14,6 +14,6 @@ By using this plugin, you can solve those problems: 
 - How can I create a "VIP world".
 - And more...
 
-But if you just want to make a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended (you can also use both to achieve more functions).
+But if you just want to make a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended. (you can also use both to achieve more functions)
 
 Don't know where to download the plugin? Visit [Download Methods](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download-Methods).
