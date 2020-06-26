@@ -1,6 +1,6 @@
 NWorldPermissions - A strange power stopping players being teleported to a world.
 
-STOP USING THIS PLUGIN, SOME STRANGE BUGS OCCURS!!!!!!!!! IF YOU CAN SOLVE IT, PLEASE CONTACT ME!
+A STRANGE BUG OCCURS: You must reload 'marks.yml' after restart the server or it won't run properly. HELP ME!
 
 ### Content:
 Main pages (You might read on them in turn):
