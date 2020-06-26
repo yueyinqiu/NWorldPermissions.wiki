@@ -1,4 +1,4 @@
-You can check the plugin(4.1.1)'s availability through these steps (and you can learn how to use it in the process): 
+You can check the plugin(4.1.0)'s availability through these steps (and you can learn how to use it in the process): 
 1. Get the operator identity;
 2. Edit the file 'messages.yml' through a text editor;
 3. Issue '/wp reload messages'. Is it available?
