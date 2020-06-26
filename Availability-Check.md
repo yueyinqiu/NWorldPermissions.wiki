@@ -1,4 +1,4 @@
-You can check the plugin(4.1.1_Pre1)'s availability through the following steps (and you can learn how to use it in the process). Please proceed in strict order.
+You can check the plugin(4.1.1_Pre2)'s availability through the following steps (and you can learn how to use it in the process). Please proceed in strict order.
 
 Messages and Command Permissions Part:
 - Issue '/nworldpermissions'. Have you received a message?
