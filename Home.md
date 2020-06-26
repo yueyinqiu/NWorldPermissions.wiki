@@ -1,5 +1,6 @@
 NWorldPermissions - A strange power stopping players being teleported to a world.
-STOP USING THIS PLUGIN, SOME STRANGE BUGS OCCURS!!!!!!!!!
+
+STOP USING THIS PLUGIN, SOME STRANGE BUGS OCCURS!!!!!!!!! IF YOU CAN SOLVE IT, PLEASE CONTACT ME!
 
 ### Content:
 Main pages (You might read on them in turn):
