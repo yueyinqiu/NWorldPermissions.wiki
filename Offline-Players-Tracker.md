@@ -13,7 +13,7 @@ And after an operator issuing '/wp tp offline', the record will be changed, then
 The 'teleport-times' is used to set how many times should the player get teleported, you can read on and understand what it's designed for.
 
 ***
-**Basic Function**
+**Basic Functions**
 
 If you just want to teleport the offline players, it will work if you set the tracker like this:
 
