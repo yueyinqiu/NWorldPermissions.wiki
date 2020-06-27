@@ -13,4 +13,5 @@ Setting 'teleport-times' bigger to one('1') or more could also avoid the command
 And when you want to teleport all the players out a world, you may issue commands like that way to make sure all players are teleported:
 - /wp tp offline <world> <mark>
 - /wp tp online <world> <mark>
-- /wp tp offline <world> <mark>
+- /wp tp online <world> <mark> -> Avoid '/back'.
+- /wp tp offline <world> <mark> -> Some may leave the game in between the step 1 to 2.
