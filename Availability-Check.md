@@ -1,6 +1,7 @@
 You can check the plugin(4.1.1_Pre2)'s availability through the following steps (and you can learn how to use it in the process). Please proceed in strict order.
 
-Messages and Command Permissions Part:
+***
+**Messages and Command Permissions Part**
 - Issue '/nworldpermissions'. Have you received a message?
 - Issue '/wp'. Have you received the same message? (If this command is occupied, you can try '/nwp', '/nwdp' or '/worldpermissions')
 - Get the operator identity;
@@ -11,7 +12,8 @@ Messages and Command Permissions Part:
 - Issue '/wp config', '/wp marks', '/wp tp' and '/wp reload'. Is there nothing happened?
 - Get the permissions as '/wp' shows, issue them again. Are they available now? (Don't forget to remove these permissions for other players after the test, you can do it now, we won't need them in the next steps)
 
-Stop Teleporting Part:
+***
+**Stop Teleporting Part**
 - Edit the file 'config.yml', adding a controlled world, and setting 'offline-players-tracker.enable' to 'true', 'offline-players-tracker.teleport-times.position-changed' to '2', 'offline-players-tracker.teleport-times.position-unchanged' to '1';
 - Get the operator identity;
 - Issue '/wp reload config'.
@@ -23,15 +25,18 @@ Stop Teleporting Part:
 - Get the operator identity;
 - Set the controlled worlds by issuing '/wp config add' and '/wp config remove'. Are they available? (you can just check it by monitoring the file 'config.yml' instead of teleporting yourself)
 
-Marks Part:
+***
+**Marks Part**
 - Add some marks by issuing '/wp marks add'. Is it available? (monitoring the file 'marks.yml')
 - Remove some of them by issuing '/wp marks remove'. Is it available?
 - Try to write the file 'marks.yml' then issue '/wp reload marks'. Is it available?
 
-Online Teleport Part:
+***
+**Online Teleport Part**
 - Issue '/wp tp online <the_world_you_are_in> <an_existed_mark>'. Have you gotten teleported?
 
-Offline Part:
+***
+**Offline Part**
 - Exit the game, is there a new directory called 'playersData'?
 - Is there a file called '<your_uuid>.yml' in the directory 'playersData'?
 - Is there a location(with the key 'position') and a boolean value 'false'(with the key 'changed') recorded in the file?
@@ -41,6 +46,7 @@ Offline Part:
 - Teleport to another world then exit the game;
 - Issue '/wp tp offline <the_world_you_are_in> <an_existed_mark>' (by other operators or by console). Does 'position' in 'playersData/<your_uuid>.yml' changed to the mark? Does 'changed' in 'playersData/<your_uuid>.yml' changed to 'true'?
 - Join the game. Dose your location changed?
-- ~~Issue '/back' or other similar commands. Does it just bring you to the same location now? (because you've teleported twice)~~ <- It won't work, see [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker).
+- Issue '/back' or other similar commands. Does it just bring you to the same location now? (because you've teleported twice) <- If it don't work, see [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker).
 
+***
 If all the answers are 'yes', your game version is fully supported, and please tell me that I can add it to the document; If not, you can also contact me and give me some details, that I may modify the plugin to be compatible with your version.
