@@ -46,4 +46,4 @@ offline-players-tracker:
 ```
 
 ***
-The n
+The next page should be [Use Cases](https://github.com/yueyinqiu/NWorldPermissions/wiki/Use-Cases).
