@@ -15,4 +15,5 @@ By using this plugin, you can solve those problems: 
 But if you just want to make a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended. (you can also use both to achieve more functions)
 
 Don't know where to download the plugin? Visit [Download Methods](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download-Methods).
+
 The next page should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
