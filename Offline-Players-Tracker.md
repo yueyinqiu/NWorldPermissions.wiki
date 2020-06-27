@@ -2,9 +2,7 @@ Here is the introduction of the 'offline-players-tracker' in 'config.yml' and th
 
 You should simply learn how it works or you may face some problems.
 
-When 'offline-players-tracker.enabled' is 'true', every time a player exit the game, the position will be recorded, and the player joining the game will be teleported here (they will be teleported 'offline-players-tracker.teleport-times.position-unchanged' times).
-
-After issuing '/wp tp offline' the record will be changed, and when the players join the game, they will be teleported (they will be teleported 'offline-players-tracker.teleport-times.position-changed' times).
+When 'offline-players-tracker.enabled' is 'true', every time a player exit the game, the position will be recorded, and the player joining the game will be teleported here for 'offline-players-tracker.teleport-times.position-unchanged' times. And after an operator issuing '/wp tp offline', the record will be changed, and when the players join the game, they will be teleported for 'offline-players-tracker.teleport-times.position-changed' times.
 
 You can set the times to zero('0') if you don't want them to get teleported.
 
