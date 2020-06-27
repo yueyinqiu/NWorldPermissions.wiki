@@ -2,7 +2,11 @@ Here is the introduction of the 'offline-players-tracker' in 'config.yml' and th
 
 You should simply learn how it works or you may face some problems.
 
-When 'offline-players-tracker.enabled' is 'true', every time a player exit the game, the position will be recorded, and the player joining the game will be teleported here for 'offline-players-tracker.teleport-times.position-unchanged' times. And after an operator issuing '/wp tp offline', the record will be changed, and when the players join the game, they will be teleported for 'offline-players-tracker.teleport-times.position-changed' times. So it will works if you set it like this:
+***
+
+When 'offline-players-tracker.enabled' is 'true', every time a player exit the game, the position will be recorded, and the player joining the game will be teleported here for 'offline-players-tracker.teleport-times.position-unchanged' times. And after an operator issuing '/wp tp offline', the record will be changed, and when the players join the game, they will be teleported for 'offline-players-tracker.teleport-times.position-changed' times.
+
+So it will works if you set it like this:
 ```yaml
 offline-players-tracker:
   enabled: true
@@ -25,3 +29,10 @@ And when you want to teleport all the players out a world, you may issue command
 - /wp tp online <world> <mark>
 - /wp tp online <world> <mark> -> Avoid '/back'.
 - /wp tp offline <world> <mark> -> Some may leave the game between the step 1 to 2.
+***
+
+***
+
+***
+
+***
