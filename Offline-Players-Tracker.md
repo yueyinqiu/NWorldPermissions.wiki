@@ -6,6 +6,8 @@ You should simply learn how it works or you may face some problems.
 
 When 'offline-players-tracker.enabled' is 'true', every time a player exit the game, the position will be recorded, and the player joining the game will be teleported here for 'offline-players-tracker.teleport-times.position-unchanged' times.
 
+You can easily find that if you don't set 'offline-players-tracker.enabled' to 'true' in advance, some players might be missed. So, if you are not sure, always keep it 'true'.
+
 And after an operator issuing '/wp tp offline', the record will be changed, then when the players join the game, they will be teleported for 'offline-players-tracker.teleport-times.position-changed' times.
 
 The 'teleport-times' is used to set how many times should the player get teleported, you can read on and understand what it's designed for.
