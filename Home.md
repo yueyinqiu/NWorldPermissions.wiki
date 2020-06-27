@@ -1,7 +1,5 @@
 NWorldPermissions - A strange power stopping players being teleported to a world.
 
-A STRANGE BUG OCCURS: You must reload 'marks.yml' after restart the server or it won't run properly.
-
 ### Content:
 Main pages (You might read on them in turn):
 - [Introduction](https://github.com/yueyinqiu/NWorldPermissions/wiki/Introduction)
