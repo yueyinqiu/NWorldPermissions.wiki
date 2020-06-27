@@ -8,6 +8,8 @@ When 'offline-players-tracker.enabled' is 'true', every time a player exit the g
 
 After issuing '/wp tp offline' the record will be changed, and when the players join the game, they will be teleported (they will be teleported 'offline-players-tracker.teleport-times.position-changed' times).
 
+You can set the times to zero('0') if you don't want them get teleported. 
+
 And when you want to teleport all the players out a world, you may issue commands like that way to make sure all players are teleported:
 - /wp tp offline <world> <mark>
 - /wp tp online <world> <mark>
