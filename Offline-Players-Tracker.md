@@ -10,3 +10,5 @@ And when you want to teleport all the players out a world, you may issue command
 - /wp tp offline <world> <mark>
 - /wp tp online <world> <mark>
 - /wp tp offline <world> <mark>
+
+_THERE IS SOMETHING UNEXPECTED: The 'teleport-times' is designed to avoid '/back', but it doesn't seem to work (you have been teleported several times, but you can still use '/back' to get back)._
