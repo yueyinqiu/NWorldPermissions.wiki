@@ -29,7 +29,7 @@ And when you want to teleport all the players out a world, you may issue command
 - /wp tp offline <world> <mark>
 - /wp tp online <world> <mark>
 - /wp tp online <world> <mark> -> Avoid '/back'.
-- /wp tp offline <world> <mark> -> Some may leave the game between the step 1 to 2.
+- /wp tp offline <world> <mark> -> Players may leave the game between the step 1 to 2, so they may haven't gotten teleported, and you should also issue this command quickly, or they might get online again...
 
 ***
 **More Functions**
