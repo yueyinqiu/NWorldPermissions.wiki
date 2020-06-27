@@ -8,7 +8,7 @@ Here are some use cases.
 - Done.
 
 ***
-**Teleport the players out a world**
+**Teleport the players out of a world**
 - Make sure the offline players tracker has been set correctly; (see [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker))
 - Issue '/wp marks add myMark' to set a mark;
 - Issue '/wp tp offline myWorld myMark' to teleport all the online players in the world 'myWorld' to the mark;
