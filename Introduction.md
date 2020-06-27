@@ -1,5 +1,3 @@
-The next page should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
-
 The main function of this plug-in is to designate certain worlds as controlled worlds, which will not be accessible unless one have corresponding permissions.
 
 If you are trying to teleport to a controlled world, you will receive a message:
@@ -16,4 +14,5 @@ By using this plugin, you can solve those problems: 
 
 But if you just want to make a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended. (you can also use both to achieve more functions)
 
+The next page should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
 Don't know where to download the plugin? Visit [Download Methods](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download-Methods).
