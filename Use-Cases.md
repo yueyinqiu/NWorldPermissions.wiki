@@ -2,9 +2,9 @@ Here are some use cases.
 
 ***
 **Build a VIP world**
-- Create a world called 'VIP';
-- Issue '/wp config add VIP';
-- Give VIP Group the permission 'nworldpermissions.forfreeto.VIP';
+- Create a world called 'myWorld';
+- Issue '/wp config add myWorld';
+- Give VIP Group the permission 'nworldpermissions.forfreeto.myWorld';
 - Done.
 
 ***
