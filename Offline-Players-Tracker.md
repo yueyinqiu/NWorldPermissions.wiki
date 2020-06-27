@@ -46,6 +46,3 @@ offline-players-tracker:
     position-changed: 2 #Teleport out firstly, then teleport again to change the '/back' postion.
     position-unchanged: 1 #Just change the '/back' postion.
 ```
-
-***
-The next page should be [Use Cases](https://github.com/yueyinqiu/NWorldPermissions/wiki/Use-Cases).
