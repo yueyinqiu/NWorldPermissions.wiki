@@ -1,5 +1,7 @@
 NWorldPermissions - A strange power stopping players being teleported to a world.
 ***
+You can find the contents in the sidebar.
+***
 The plugin can be found here:
 - [www.spigotmc.org](https://www.spigotmc.org/resources/nworldpermissions.80417/)
 
