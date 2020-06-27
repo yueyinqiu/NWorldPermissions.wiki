@@ -1,7 +1,7 @@
 Here are some use cases.
 
 ***
-**VIP World**
+**Build a VIP world**
 - Create a world called 'VIP';
 - Issue '/wp config add VIP';
 - Give VIP Group the permission 'nworldpermissions.forfreeto.VIP';
