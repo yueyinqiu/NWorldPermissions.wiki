@@ -41,6 +41,6 @@ Offline Part:
 - Teleport to another world then exit the game;
 - Issue '/wp tp offline <the_world_you_are_in> <an_existed_mark>' (by other operators or by console). Does 'position' in 'playersData/<your_uuid>.yml' changed to the mark? Does 'changed' in 'playersData/<your_uuid>.yml' changed to 'true'?
 - Join the game. Dose your location changed?
-- ~~Issue '/back' or other similar commands. Does it just bring you to the same location now? (because you've teleported twice)~~ <- It would work, see [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker).
+- ~~Issue '/back' or other similar commands. Does it just bring you to the same location now? (because you've teleported twice)~~ <- It won't work, see [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker).
 
 If all the answers are 'yes', your game version is fully supported, and please tell me that I can add it to the document; If not, you can also contact me and give me some details, that I may modify the plugin to be compatible with your version.
