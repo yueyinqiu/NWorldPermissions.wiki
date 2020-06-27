@@ -43,7 +43,7 @@ If you're using 'Essentials' and want this feature, set 'register-back-in-listen
 offline-players-tracker:
   enabled: true
   teleport-times:
-    position-changed: 2 #Teleport out, then teleport again to change the '/back' postion.
+    position-changed: 2 #Teleport out firstly, then teleport again to change the '/back' postion.
     position-unchanged: 1 #Just change the '/back' postion.
 ```
 
