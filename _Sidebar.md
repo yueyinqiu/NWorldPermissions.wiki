@@ -1,5 +1,5 @@
 ## Main pages
-You might read on them in turn.
+You may read on them in turn.
 - [Introduction](https://github.com/yueyinqiu/NWorldPermissions/wiki/Introduction)
 - [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms)
 - [Commands and Permissions](https://github.com/yueyinqiu/NWorldPermissions/wiki/Commands-and-Permissions)
@@ -7,6 +7,6 @@ You might read on them in turn.
 - [Use Cases](https://github.com/yueyinqiu/NWorldPermissions/wiki/Use-Cases)
 
 ## More
-Most of them is linked in main pages
+Most of them are linked in main pages.
 - [Availability Check](https://github.com/yueyinqiu/NWorldPermissions/wiki/Availability-Check)
 - [Download Methods](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download-Methods)
