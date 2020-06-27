@@ -14,4 +14,4 @@ And when you want to teleport all the players out a world, you may issue command
 - /wp tp offline <world> <mark>
 - /wp tp online <world> <mark>
 - /wp tp online <world> <mark> -> Avoid '/back'.
-- /wp tp offline <world> <mark> -> Some may leave the game in between the step 1 to 2.
+- /wp tp offline <world> <mark> -> Some may leave the game between the step 1 to 2.
