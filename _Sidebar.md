@@ -4,6 +4,7 @@ You might read on them in turn.
 - [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms)
 - [Commands and Permissions](https://github.com/yueyinqiu/NWorldPermissions/wiki/Commands-and-Permissions)
 - [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker)
+- [Use Cases](https://github.com/yueyinqiu/NWorldPermissions/wiki/Use-Cases)
 
 ## More:
 Most of them is linked in main pages
