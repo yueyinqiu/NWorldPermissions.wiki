@@ -6,7 +6,7 @@ If you are trying to teleport to a controlled world, you will receive a message:
 And if you have a permission "nworldpermissions.forfreeto.<world_name>":
 ![](https://i.postimg.cc/gcxTgp6w/image-1.png)  
 
-The messages are customizable. And this plugin provides the ability to teleport the players (including the offline ones) out a world.
+The messages are customizable. And this plugin provides the ability to teleport the players (including the offline ones) out of a world.
 
 ***
 By using this plugin, you can solve those problems: 
