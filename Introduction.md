@@ -10,7 +10,7 @@ The messages are customizable. And this plugin provides the ability to teleport�
 
 ***
 By using this plugin, you can solve those problems: 
-- After a world is reset, and  I'd like the builders going to build something first, how to temporarily prevent players from entering?
+- After a world is reset, and I'd like the builders going to build something first, how to temporarily prevent players from entering?
 - When a world is going to be reset, how to teleport out the players in that world?
 - How can I create a "VIP world".
 - And more...
