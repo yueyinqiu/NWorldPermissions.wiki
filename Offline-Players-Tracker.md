@@ -8,7 +8,7 @@ After issuing '/wp tp offline' the record will be changed, and when the players 
 
 You can set the times to zero('0') if you don't want them to get teleported.
 
-Setting 'teleport-times' bigger than one could avoid the commands like '/back', which teleport you to the previous position. If you're using 'Essentials' and want this feature, set 'register-back-in-listener' to 'true' (in 'Essentials'), otherwise it won't be recorded by 'Essentials'.
+Setting 'teleport-times' bigger to one('1') or more could also avoid the commands like '/back', which teleport you to the previous position. If you're using 'Essentials' and want this feature, set 'register-back-in-listener' to 'true' (in 'Essentials'), otherwise it won't be recorded by 'Essentials'.
 
 And when you want to teleport all the players out a world, you may issue commands like that way to make sure all players are teleported:
 - /wp tp offline <world> <mark>
