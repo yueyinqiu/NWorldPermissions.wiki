@@ -12,6 +12,7 @@ You can download the plugin in the following ways.
 
 ***
 **Obsoleted**
+
 [https://dev.bukkit.org/projects/nworldpermissions](https://dev.bukkit.org/projects/nworldpermissions)
 
 [https://pan.baidu.com/s/1spKMlyodOXS13Nz8sE3V-g](https://pan.baidu.com/s/1spKMlyodOXS13Nz8sE3V-g) (ssc3)
