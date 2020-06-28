@@ -1,5 +1,5 @@
-In the latest version, issuing '/wp' can get all, so I'm not willing to put it here.  
-The only permissions you can't find in the hints is 'nworldpermissions.forfreeto.<world_name>'. It will give a player the access to a controlled world.  
+In most versions, issuing '/wp' can get all, so I'm not willing to copy it here.  
+The only permissions you can't find in the messages is 'nworldpermissions.forfreeto.<world_name>'. It will give a player the right to enter a controlled world.  
 
 If you still don't know how to use the plugin, visit [Availability Check](./Availability-Check) or [Use Cases](./Use-Cases).  
 
