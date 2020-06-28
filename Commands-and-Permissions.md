@@ -7,4 +7,4 @@ If you still don't know how to use the plugin, visit [Availability Check](./Avai
 > In previous versions, the permissions might be: 'nworldpermissions.toworld.<world_name>', 'nworldpermissions.reload' or 'nworldpermissions.admin'.
 
 ***
-The next page should be [Offline Players Tracker](https://github.com/yueyinqiu/NWorldPermissions/wiki/Offline-Players-Tracker).
+The next page should be [Offline Players Tracker](./Offline-Players-Tracker).
