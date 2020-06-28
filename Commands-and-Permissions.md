@@ -4,6 +4,3 @@ The only permissions you can't find in the hints is 'nworldpermissions.forfreeto
 If you still don't know how to use the plugin, visit [Availability Check](./Availability-Check) or [Use Cases](./Use-Cases).  
 
 > In previous versions, the permissions might be: 'nworldpermissions.toworld.<world_name>', 'nworldpermissions.reload' or 'nworldpermissions.admin'.
-
-***
-The next page should be [Offline Players Tracker](./Offline-Players-Tracker).
