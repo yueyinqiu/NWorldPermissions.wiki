@@ -6,6 +6,3 @@ These versions have been tested by users (so it may not be credible):
 - On 1.15.2(Paper/Spigot)：ALL THE VERSIONS
 
 If your game version isn't among them, you may follow [Availability Check](./Availability-Check) and test it by yourself. Don't forget to tell me the result.
-
-***
-The next page should be [Commands and Permissions](./Commands-and-Permissions).
