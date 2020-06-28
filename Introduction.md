@@ -8,10 +8,10 @@ By using this plugin, you can solve those problems: 
 - After a world is reset, and I'd like the builders going to build something first, how to temporarily prevent players from entering?
 - When a world is going to be reset, how to teleport out the players in that world?
 - How can I create a "VIP world"?
-- And more... (visit [Use Cases](https://github.com/yueyinqiu/NWorldPermissions/wiki/Use-Cases) to get the use cases)
+- And more... (visit [Use Cases](./Use-Cases) to get the use cases)
 But if you just want a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended. (you can also use both to achieve more functions)
 
-Don't know where to download the plugin? Visit [Download Methods](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download-Methods).
+Don't know where to download the plugin? Visit [Download Methods](./Download-Methods).
 
 ***
-The next page should be [Available Platforms](Available-Platforms).
+The next page should be [Available Platforms](./Available-Platforms).
