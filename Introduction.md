@@ -14,4 +14,4 @@ But if you just want a resource world, the plugin ['Resource World'](https://www
 Don't know where to download the plugin? Visit [Download Methods](https://github.com/yueyinqiu/NWorldPermissions/wiki/Download-Methods).
 
 ***
-The next page should be [Available Platforms](https://github.com/yueyinqiu/NWorldPermissions/wiki/Available-Platforms).
+The next page should be [Available Platforms](Available-Platforms).
