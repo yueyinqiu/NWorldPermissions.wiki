@@ -1,9 +1,9 @@
 ## Main pages
 You may read on them in turn.
 - [Introduction](./Introduction)
-- [Available Platforms](./Available-Platforms)
 - [Commands and Permissions](./Commands-and-Permissions)
 - [Offline Players Tracker](./Offline-Players-Tracker)
+- [Available Platforms](./Available-Platforms)
 
 ## More
 Most of them are linked in main pages.
