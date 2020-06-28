@@ -15,6 +15,3 @@ By using this plugin, you can solve those problems (you may visit [Use Cases](./
 > But if you just want a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended. (you can also use both)
 
 Don't know how to download the plugin? Visit [How to download?](./How-to-download%3F).
-
-***
-The next page should be [Available Platforms](./Available-Platforms).
