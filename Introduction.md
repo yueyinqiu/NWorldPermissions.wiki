@@ -1,18 +1,20 @@
-The main function of this plugin is to designate certain worlds as controlled worlds, which will not be accessible unless one have corresponding permissions.  
-If you are trying to teleport to a controlled world, you will receive a message: ![](https://i.postimg.cc/DfNc0b00/image.png)  
-And if you have a permission "nworldpermissions.forfreeto.<world_name>": ![](https://i.postimg.cc/gcxTgp6w/image-1.png)  
-The messages are customizable. And this plugin provides the ability to teleport the players (including the offline ones) out of a world.  
+The main function of this plugin is to set certain worlds as controlled, which will not be accessible unless the player have the corresponding permission.  
+When teleporting to a controlled world, the player would get stopped and receive a message: ![](https://i.postimg.cc/DfNc0b00/image.png)  
+But when the player have the permission "nworldpermissions.forfreeto.<world_name>": ![](https://i.postimg.cc/gcxTgp6w/image-1.png)  
+All the messages that could be shown to players are customizable.  
+
+This plugin also provides the ability to teleport all the players out of a world (including the offline ones).  
 
 ***
-By using this plugin, you can solve those problems: 
-- After a world is reset, and I'd like the builders going to build something first, how to temporarily prevent players from entering?
-- When a world is going to be reset, how to teleport out the players in that world?
+By using this plugin, you can solve those problems (you may visit [Use Cases](./Use-Cases) later to get the use cases): 
+- A world has been reset, and I'd like to build something first, how to temporarily prevent players from entering?
+- When a world is going to be reset, how to teleport the players out of that world?
 - How can I create a "VIP world"?
-- And more... (visit [Use Cases](./Use-Cases) to get the use cases)
+- And more...
 
-But if you just want a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended. (you can also use both to achieve more functions)
+> But if you just want a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended. (you can also use both)
 
-Don't know where to download the plugin? Visit [How to download?](./How-to-download%3F).
+Don't know how to download the plugin? Visit [How to download?](./How-to-download%3F).
 
 ***
 The next page should be [Available Platforms](./Available-Platforms).
