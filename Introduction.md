@@ -11,7 +11,7 @@ By using this plugin, you can solve those problems: 
 - And more... (visit [Use Cases](./Use-Cases) to get the use cases)
 But if you just want a resource world, the plugin ['Resource World'](https://www.spigotmc.org/resources/75994) is more recommended. (you can also use both to achieve more functions)
 
-Don't know where to download the plugin? Visit [Download Methods](./Download-Methods).
+Don't know where to download the plugin? Visit [How to download?](./How to download%F7).
 
 ***
 The next page should be [Available Platforms](./Available-Platforms).
