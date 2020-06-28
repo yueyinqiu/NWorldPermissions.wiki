@@ -1,5 +1,5 @@
 ## Home
-- [Home](./Introduction)
+- [Home](./Home)
 
 ## Main pages
 You may read them in turn.
