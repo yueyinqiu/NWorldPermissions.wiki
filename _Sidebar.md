@@ -1,5 +1,5 @@
 ## Main pages
-You may read on them in turn.
+You may read them in turn.
 - [Introduction](./Introduction)
 - [Commands and Permissions](./Commands-and-Permissions)
 - [Offline Players Tracker](./Offline-Players-Tracker)
