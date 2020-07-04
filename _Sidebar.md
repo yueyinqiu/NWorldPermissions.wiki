@@ -1,5 +1,4 @@
 # Contents
-## Home
 - [Home](./Home)
 
 ## Main pages
