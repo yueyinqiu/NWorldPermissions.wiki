@@ -1,6 +1,6 @@
 The main function of this plugin is to set certain worlds as controlled, which will not be accessible unless the player have the corresponding permission.  
-When teleporting to a controlled world, the player would get stopped and receive a message: ![](https://i.postimg.cc/DfNc0b00/image.png)  
-But when the player have the permission "nworldpermissions.forfreeto.<world_name>": ![](https://i.postimg.cc/gcxTgp6w/image-1.png)  
+When teleporting to a controlled world, the player would get stopped and receive a message: ![](https://i.postimg.cc/1tDvPFNv/deny.png)  
+But when the player have the permission "nworldpermissions.forfreeto.<world_name>": ![](https://i.postimg.cc/x8Ytddvn/per.png)  
 All the messages that could be shown to players are customizable.  
 
 This plugin also provides the ability to teleport all the players out of a world (including the offline ones).  
