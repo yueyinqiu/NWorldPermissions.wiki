@@ -3,7 +3,7 @@ The only permissions you can't find in the messages is 'nworldpermissions.forfre
 
 ***
 In most versions, issuing '/wp' can also get all the commands.  
-You should fill all the `<x>` a value, and `[x = y]` means that if you don't fill in a value, it will be 'y'.
+You should fill all the `<x>` a value, and `[x = y]` means that if you don't fill it with a value, the value 'y' will be used.
 
 ***
 If you still don't know how to use the plugin, visit [Availability Check](./Availability-Check) or [Use Cases](./Use-Cases).  
