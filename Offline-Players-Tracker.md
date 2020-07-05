@@ -41,8 +41,8 @@ Then you may set the tracker like this:
 offline-players-tracker:
   enabled: true
   teleport-times:
-    position-changed: 2 #Teleport out firstly, then teleport again to change the '/back' postion.
-    position-unchanged: 1 #Just change the '/back' postion.
+    position-changed: 2 #Teleport out firstly, then teleport again to change the '/back' position.
+    position-unchanged: 1 #Just change the '/back' position.
 ```
 And when teleport out the players, you may also issue one more command to avoid online players' '/back':
 - /wp tp offline <world> <mark>
