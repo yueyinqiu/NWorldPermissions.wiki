@@ -23,11 +23,12 @@ You can check the plugin(4.2.0)'s availability through the following steps (and 
 - Give yourself the permission 'nworldpermissions.forfreeto.<controlled_world>';
 - Try to teleport to the controlled world again. Have you successfully teleported here and received a message?
 - Get the operator identity;
-- Set the controlled worlds by issuing '/wp config add' and '/wp config remove'. Are they available? (you can just check it by monitoring the file 'config.yml' instead of teleporting yourself)
+- Set the controlled worlds by issuing '/wp worlds add' and '/wp worlds remove'. Are they available? (you can just monitor them by '/wp worlds list' or the file 'config.yml', instead of by teleporting yourself)
 
 ***
 **Marks Part**
-- Add some marks by issuing '/wp marks add'. Is it available? (monitoring the file 'marks.yml')
+- Issue '/wp marks list'. Is it available?
+- Add some marks by issuing '/wp marks add'. Is it available? (monitoring them by '/wp marks list' and the file 'marks.yml')
 - Remove some of them by issuing '/wp marks remove'. Is it available?
 - Try to write the file 'marks.yml' then issue '/wp reload marks'. Is it available?
 
