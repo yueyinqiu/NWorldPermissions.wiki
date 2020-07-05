@@ -25,7 +25,7 @@ offline-players-tracker:
 When you want to teleport all the players out a world, you may issue commands like this way to make sure all players are teleported:
 - /wp tp offline <world> <mark>
 - /wp tp online <world> <mark>
-- /wp tp offline <world> <mark> -> Players may leave the game between the step 1 to 2, so they may haven't gotten teleported, and you should also issue this command quickly, or they might get online again...
+- /wp tp offline <world> <mark> _-> Players may leave the game between the step 1 to 2, so they may haven't gotten teleported, and you should also issue this command quickly, or they might get online again..._
 
 But this will leave a hidden problem -- they might use '/back' to get back. Oh, don't worry, it doesn't means they can get back to a controlled world, just continue reading to know more.
 ***
