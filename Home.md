@@ -1,4 +1,4 @@
-NWorldPermissions - A strange power stopping players being teleported to a world.  
+**NWorldPermissions - A strange power stopping players being teleported to a world.**  
 
 _**The contents could be found in the sidebar.**_
 
