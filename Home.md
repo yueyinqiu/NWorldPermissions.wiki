@@ -1,6 +1,6 @@
 NWorldPermissions - A strange power stopping players being teleported to a world.  
 
-The contents could be found in the sidebar.
+_**The contents could be found in the sidebar.**_
 
 ***
 The plugin can be found here:
