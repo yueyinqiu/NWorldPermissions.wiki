@@ -3,4 +3,4 @@ Contact me in the following ways:
 - [Join the QQ Group 574298353.](//shang.qq.com/wpa/qunwpa?idkey=a72d1032c725fb032d3084295020b189309145d9c5eb1d0cb2833e195bd3eaf4) _<-Recommended_
 - [Email yueyinqiu5990@qq.com.](mailto:yueyinqiu5990@qq.com)
 
-_pls in Chinese or in English_
+_pls in Chinese/English_
