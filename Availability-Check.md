@@ -9,7 +9,7 @@ You can check the plugin(4.22)'s availability through the following steps (and y
 - Issue '/wp reload messages'. Have you received a message?
 - Issue '/wp'. Is the message changed?
 - Cancel your operator identity;
-- Issue '/wp config', '/wp marks', '/wp tp' and '/wp reload'. Is there nothing happened?
+- Issue '/wp worlds', '/wp marks', '/wp tp' and '/wp reload'. Is there nothing happened?
 - Get the permissions as '/wp' shows, issue them again. Are they available now? (Don't forget to remove these permissions for other players after the test, you can do it now, we won't need them in the next steps)
 
 ***
