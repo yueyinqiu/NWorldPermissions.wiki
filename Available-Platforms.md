@@ -1,5 +1,5 @@
 The package is built on bukkit-1.15.2-R0.1-20200606.093523-114 with java1.8.0_181.  
-But in theory, lower versions are supported.  
+But in theory, lower and higher versions are also supported.  
 
 These versions have been tested by users (so it may not be credible):
 |Version       |1.0|1.1|2.0.0|2.0.1|2.0.2|2.0.3|3.0.0|3.1.0|3.1.1|4.0.0|4.0.1|4.0.2|4.0.3|4.1.0|4.2.0|4.21|4.22|4.30|
