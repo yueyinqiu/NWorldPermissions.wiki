@@ -10,7 +10,7 @@ These versions have been tested by users (so it may not be credible):
 |1.15.2(Paper) |T  |T  |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T   |T   |    |
 |1.16.1(Spigot)|   |   |     |     |     |     |     |     |     |     |     |     |     |     |     |    |T   |T   |
 
-'T' represents that this version of plugin has been tested on this version of game.
+'T' represents that such version of plugin has been tested on such game.
 
 ***
 If your game version isn't among them, you may follow [Availability Check](./Availability-Check) and test it by yourself. Don't forget to tell me the result.
