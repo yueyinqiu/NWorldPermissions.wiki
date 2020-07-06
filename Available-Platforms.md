@@ -9,6 +9,7 @@ These versions have been tested by users (so it may not be credible):
 |1.15.2(Spigot)|T  |T  |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T   |T   |    |
 |1.15.2(Paper) |T  |T  |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T    |T   |T   |    |
 |1.16.1(Spigot)|   |   |     |     |     |     |     |     |     |     |     |     |     |     |     |    |T   |T   |
+
 'T' represents that this version of plugin has been tested on this version of game.
 
 ***
