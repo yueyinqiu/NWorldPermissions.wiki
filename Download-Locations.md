@@ -2,6 +2,10 @@ You can download the plugin in the following locations.
 
 ***
 **Recommended**
+- [https://yueyinqiu.github.io/NWorldPermissions/download](https://yueyinqiu.github.io/NWorldPermissions/download)
+
+***
+**Available**
 - [https://github.com/yueyinqiu/NWorldPermissions/releases](https://github.com/yueyinqiu/NWorldPermissions/releases)
 
 ***
