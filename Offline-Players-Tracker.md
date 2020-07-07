@@ -46,8 +46,7 @@ offline-players-tracker:
 ```
 And when teleport out the players, you may also issue one more command to avoid online players' '/back':
 - /wp tp offline <world> <mark>
-- /wp tp online <world> <mark>
-- **/wp tp online <world> <mark>**
+- /wp tp online <world> <mark> 2
 - /wp tp offline <world> <mark>
 
 But if you issue the commands this way, the players will receive two same messages. I may add the feature in newer versions. (to teleport them many times in one command and one message)
