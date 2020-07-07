@@ -44,7 +44,7 @@ offline-players-tracker:
     position-changed: 2 #Teleport out firstly, then teleport again to change the '/back' position.
     position-unchanged: 1 #Just change the '/back' position.
 ```
-And when teleport out the players, you may also issue one more command to avoid online players' '/back':
+And when teleport out the players, you may also teleport the online players one more time to avoid their '/back':
 - /wp tp offline <world> <mark>
 - /wp tp online <world> <mark> 2
 - /wp tp offline <world> <mark>
