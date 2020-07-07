@@ -1,4 +1,4 @@
-You can check the plugin(4.30)'s availability through the following steps (and you can learn how to use it in the process). Please proceed in strict order.
+You can check the plugin(4.31)'s availability through the following steps (and you can learn how to use it in the process). Please proceed in strict order.
 
 ***
 **Messages and Command Permissions Part**
@@ -10,7 +10,7 @@ You can check the plugin(4.30)'s availability through the following steps (and y
 - Issue '/wp'. Is the message changed?
 - Cancel your operator identity;
 - Issue '/wp worlds', '/wp marks', '/wp tp' and '/wp reload'. Is there nothing happened?
-- Get the permissions as '/wp' shows, issue them again. Are they available now? (Don't forget to remove these permissions for other players after the test, you can do it now, we won't need them in the next steps)
+- Get the permissions as '/wp' shows, issue them again. Are they available now? (Don't forget to remove these permissions for other players after the test, and we won't need them in the next steps so you can do it now)
 
 ***
 **Stop Teleporting Part**
