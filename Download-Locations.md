@@ -1,4 +1,4 @@
-You can download the plugin in the following ways.
+You can download the plugin in the following locations.
 
 ***
 **Recommended**
