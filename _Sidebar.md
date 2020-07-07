@@ -10,6 +10,6 @@ You may read them in turn.
 
 ## More
 Most of them are linked in main pages.
-- [How to download?](./How-to-download%3F)
+- [Download Locations](./Download-Locations)
 - [Use Cases](./Use-Cases)
 - [Availability Check](./Availability-Check)
