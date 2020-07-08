@@ -6,7 +6,7 @@ It is recommended to read all the main pages, especially [the Offline Players Tr
 
 ***
 The plugin can be found here:
-- [www.spigotmc.org](https://www.spigotmc.org/resources/nworldpermissions.80417/)
+- [www.spigotmc.org](https://www.spigotmc.org/resources/80417/)
 
 The plugin used to be published here:
 - [www.mcbbs.net](https://www.mcbbs.net/thread-1060874-1-1.html)
