@@ -13,4 +13,7 @@ You may read them in turn.
 Most of them are linked in main pages.
 - [Download Locations](./Download-Locations)
 - [Use Cases](./Use-Cases)
+
+## Obsoleted pages
+These pages are obsoleted, but they may still help you.
 - [Availability Check](./Availability-Check)
