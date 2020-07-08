@@ -5,7 +5,7 @@ If you enabled the checker, it will check for the latest version in a regular pe
 
 ***
 The period will be 'update-checker.period'.  
-Its unit is ['game tick'](https://minecraft.gamepedia.com/Tick#Game_tick), and it should be setted as a 'long' value.  
+Its unit is ['game tick'](https://minecraft.gamepedia.com/Tick#Game_tick), and its type is 'long integer'.  
 If it is set smaller than '1', '36000' will be used instead.
 
 ***
