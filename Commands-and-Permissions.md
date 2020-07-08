@@ -6,6 +6,6 @@ In most versions, issuing '/wp' can also get all the commands.
 You should fill all the `<x>` with a particular value, and `[x = y]` means that if you don't fill it, the value 'y' will be used.
 
 ***
-If you still don't know how to use the plugin, visit [Availability Check](./Availability-Check) or [Use Cases](./Use-Cases).  
+If you still don't know how to use the plugin, visit [Use Cases](./Use-Cases).  
 
 > In previous versions, the permissions might be: 'nworldpermissions.toworld.<world_name>', 'nworldpermissions.reload' or 'nworldpermissions.admin'.
