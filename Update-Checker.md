@@ -7,7 +7,7 @@ If you use the old version of 'config.yml', it will still be seen not to enable 
 
 ***
 The period will be 'update-checker.period'.  
-Its unit is 'tick', and it should be setted as a 'long' value.  
+Its unit is ['game tick'](https://minecraft.gamepedia.com/Tick#Game_tick), and it should be setted as a 'long' value.  
 If it is set smaller than '1', '36000' will be used instead.
 
 ***
