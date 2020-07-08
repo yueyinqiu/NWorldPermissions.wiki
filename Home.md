@@ -11,3 +11,4 @@ The plugin can be found here:
 The plugin used to be published here:
 - [www.mcbbs.net](https://www.mcbbs.net/thread-1060874-1-1.html)
 - [dev.bukkit.org](https://dev.bukkit.org/projects/nworldpermissions)
+- [www.zuimc.com](http://www.zuimc.com/thread-82912-1-1.html)
