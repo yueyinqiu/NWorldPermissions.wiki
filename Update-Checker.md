@@ -1,8 +1,7 @@
 Here is the introduction of the 'update-checker' in 'config.yml' and the command '/wp version latest'.
 
 ***
-If you enabled the checker, it will check for the latest version in a regular period.  
-If the checker isn't enabled, you can't use the command '/wp version latest'.
+If you enabled the checker, it will check for the latest version in a regular period then you can use the command '/wp version latest'.
 
 ***
 The period will be 'update-checker.period'.  
