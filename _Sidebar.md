@@ -7,7 +7,6 @@ You may read them in turn.
 - [Commands and Permissions](./Commands-and-Permissions)
 - [Offline Players Tracker](./Offline-Players-Tracker)
 - [Update Checker](./Update-Checker)
-- [Available Platforms](./Available-Platforms)
 
 ## More
 Most of them are linked in main pages.
@@ -16,4 +15,5 @@ Most of them are linked in main pages.
 
 ## Obsoleted pages
 These pages are obsoleted, but they may still help you.
+- [Available Platforms](./Available-Platforms)
 - [Availability Check](./Availability-Check)
