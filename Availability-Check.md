@@ -1,4 +1,5 @@
-> Because the plugin is getting complex, this page has stopped updating since 4.31. Just test some parts you need in the way you like.
+> Because the plugin is getting complex, this page has stopped updating since 4.31.
+> Just test some parts you need in the way you like.
 
 You can check the plugin(4.31)'s availability through the following steps (and you can learn how to use it in the process). Please proceed in strict order.
 
