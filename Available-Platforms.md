@@ -1,3 +1,6 @@
+> Because the plugin is getting complex, this page has stopped updating since 4.31.  
+> Just test some parts you need in the way you like.
+
 The package is built on bukkit-1.15.2-R0.1-20200606.093523-114 with java1.8.0_181.  
 But in theory, lower and higher versions are also supported.  
 
@@ -11,6 +14,3 @@ These versions have been tested by users (so it may not be credible):
 |1.16.1(Spigot)|   |   |     |     |     |     |     |     |     |     |     |     |     |     |     |    |T   |T   |T   |
 
 'T' represents that such version of plugin has been tested on such game.
-
-> Because the plugin is getting complex, this table has stopped updating since 4.31.  
-> Just test some parts you need in the way you like.
