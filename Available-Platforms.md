@@ -12,5 +12,5 @@ These versions have been tested by users (so it may not be credible):
 
 'T' represents that such version of plugin has been tested on such game.
 
-***
-If your game version isn't among them, you may follow [Availability Check](./Availability-Check) and test it by yourself. Don't forget to tell me the result.
+> Because the plugin is getting complex, this table has stopped updating since 4.32.  
+> Just test some parts you need in the way you like.
