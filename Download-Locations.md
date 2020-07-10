@@ -10,6 +10,6 @@ You can download the compiled package(.jar) at the following locations.
 
 ***
 **Obsoleted**
-- [https://www.spigotmc.org/resources/nworldpermissions.80417/](https://www.spigotmc.org/resources/nworldpermissions.80417/)
+- [https://www.spigotmc.org/resources/nworldpermissions.80417/history](https://www.spigotmc.org/resources/nworldpermissions.80417/history)
 - [https://dev.bukkit.org/projects/nworldpermissions/files](https://dev.bukkit.org/projects/nworldpermissions/files)
 - [https://pan.baidu.com/s/1spKMlyodOXS13Nz8sE3V-g](https://pan.baidu.com/s/1spKMlyodOXS13Nz8sE3V-g) (ssc3)
