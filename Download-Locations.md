@@ -1,4 +1,4 @@
-You can download the plugin in the following locations.
+You can download the compiled package(.jar) in the following locations.
 
 ***
 **Recommended**
