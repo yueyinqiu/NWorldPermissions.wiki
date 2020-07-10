@@ -3,7 +3,7 @@ After you set a world controlled, the players have the permission "nworldpermiss
 ![](https://i.postimg.cc/TwrnZDcS/teleported.png)  
 And if the player doesn't have such a permission:  
 ![](https://i.postimg.cc/KzXnqNtB/denied.png)  
-All the messages that could be shown to players are customizable.  
+All the messages are customizable.  
 
 This plugin also provides the ability to teleport all the players out of a world (including the offline ones).  
 
