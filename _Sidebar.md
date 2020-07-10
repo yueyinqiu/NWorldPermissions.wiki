@@ -1,5 +1,5 @@
 # Contents
-- [Home](./Home)
+- [Home](./)
 
 ## Main pages
 You may read them in turn.
