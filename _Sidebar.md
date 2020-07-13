@@ -4,6 +4,7 @@
 ## Main pages
 You may read them in turn.
 - [Introduction](./Introduction)
+- [Custom Options of Worlds](./Custom-Options-of-Worlds)
 - [Commands and Permissions](./Commands-and-Permissions)
 - [Offline Players Tracker](./Offline-Players-Tracker)
 - [Update Checker](./Update-Checker)
