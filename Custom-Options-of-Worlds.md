@@ -7,4 +7,4 @@ This will be used when sending messages to players ('messages.to-players' in 'me
 
 ***
 **Thrust**  
-This will be used when pushing players. Players will get pushed when trying to teleport to a controlled world through a portal(the end or nether) without the permissions.
+This will be used when pushing players. Players will get pushed when trying to teleport to a controlled world through a portal(the end or nether) without the permission.
