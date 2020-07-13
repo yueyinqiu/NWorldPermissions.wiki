@@ -1,4 +1,4 @@
-There are two custom options.  
+There are 3 custom options.  
 These options could be set by '/wp worlds set', and get by '/wp worlds get'.
 
 ***
