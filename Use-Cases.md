@@ -3,8 +3,16 @@ Here are some use cases.
 ***
 **Build a VIP world**
 - Create a world called 'myWorld';
-- Issue '/wp config add myWorld';
+- Issue '/wp worlds control myWorld';
+- Issue '/wp worlds set display myWorld VIP_WORLDDDDDDDD';
 - Give VIP Group the permission 'nworldpermissions.forfreeto.myWorld';
+- Done.
+
+***
+**Only allow VIP to get into the nether (other players get into the nether portal will get pushed)**
+- Issue '/wp worlds control world_nether';
+- Give VIP Group the permission 'nworldpermissions.forfreeto.world_nether';
+- Issue '/wp worlds set thrust 0.3';
 - Done.
 
 ***
