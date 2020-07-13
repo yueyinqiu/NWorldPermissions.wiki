@@ -10,8 +10,8 @@ Here are some use cases.
 
 ***
 **Only allow VIP to get into the nether (other players get into the nether portal will get pushed)**
-- Issue '/wp worlds control world_nether';
 - Give VIP Group the permission 'nworldpermissions.forfreeto.world_nether';
+- Issue '/wp worlds control world_nether';
 - Issue '/wp worlds set thrust 0.3';
 - Done.
 
