@@ -6,4 +6,4 @@ You can download the files on [crwd.in/nworldpermissions](//crwd.in/nworldpermis
 All the translation is done by other users or by machines, so it may be incorrect.
 
 ***
-If here are some incorrect translations, you also may help to chanege it on [crwd.in/nworldpermissions](//crwd.in/nworldpermissions).
+If here are some incorrect translations, you may help to chanege it on [crwd.in/nworldpermissions](//crwd.in/nworldpermissions).
