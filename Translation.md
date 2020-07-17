@@ -4,7 +4,7 @@ If you just want the plugin being in your language, just download the translated
 ***
 You can download the files on [crwd.in/nworldpermissions](//crwd.in/nworldpermissions) or directly on [github.com/yueyinqiu/NWorldPermissions/tree/master/translations](//github.com/yueyinqiu/NWorldPermissions/tree/master/translations).  
 All the translation is done by other users or by machines, so it may be incorrect.  
-And we just selected the 'top 30', if you want more languages or provide other languages' translation, please contact us.
+And we just selected the 'top 30', if you want more languages or you can provide other languages' translation, please contact us.
 
 ***
 If here are some incorrect translations, you may help to chanege it on [crwd.in/nworldpermissions](//crwd.in/nworldpermissions).
