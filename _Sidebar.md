@@ -8,6 +8,7 @@ You may read them in turn.
 - [Commands and Permissions](./Commands-and-Permissions)
 - [Offline Players Tracker](./Offline-Players-Tracker)
 - [Update Checker](./Update-Checker)
+- [Translation](./Translation)
 
 ## More
 Most of them are linked in main pages.
