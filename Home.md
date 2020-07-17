@@ -6,6 +6,4 @@ It is recommended to read all the main pages, especially [the Offline Players Tr
 
 ***
 Don't know how to download the plugin? Visit [Download Locations](./Download-Locations).  
-Help translate the plugin: [crwd.in/nworldpermissions](//crwd.in/nworldpermissions).  
-
 _看英语吃力？直接通过下方的方式联系吧！_
