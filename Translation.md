@@ -9,3 +9,4 @@ And we just selected the 'top 30', if you want more languages or you can provide
 
 ***
 If here are some incorrect translations, you may help to change it on [crwd.in/nworldpermissions](//crwd.in/nworldpermissions).
+You may also help us correct the documentation. Just contact us in the following ways.
