@@ -56,4 +56,4 @@ You can check the plugin(4.31)'s availability through the following steps (and y
 - Issue '/back' or other similar commands. Does it just bring you to the same location now? (because you've teleported twice)
 
 ***
-If all the answers are 'yes', your game version is fully supported, and please tell me that I can add it to the document; If not, you can also contact us and give us some details, that I may modify the plugin to be compatible with your version.
+If all the answers are 'yes', your game version is fully supported, and please tell me that we can add it to the document; If not, you can also contact us and give us some details, that we may modify the plugin to be compatible with your version.
