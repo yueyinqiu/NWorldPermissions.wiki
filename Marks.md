@@ -1,4 +1,5 @@
-We support MarksAPI, but will still work without that API.
+You need to set marks before teleport players out a world.  
+MarksAPI is supported, and the plugin will still work without that API.
 
 ***
 
