@@ -4,7 +4,8 @@ And we support MarksAPI. Only who has the permission 'nworldpermissions.marks.li
 
 ***
 In most versions, issuing '/wp' can also get all the commands.  
-You should fill all the `<x>` with a particular value. `<x = y>` means that if you don't fill it, the value 'y' will be used. `[x]` means optional.
+You should fill all the `<x>` with a particular value, except `<x = y>`, which means that if you don't fill it, the value 'y' will be used.  
+`[x]` means optional.
 
 ***
 If you still don't know how to use the plugin, visit [Use Cases](./Use-Cases).  
