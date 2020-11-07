@@ -9,7 +9,7 @@ It is to be noted that only when 'offline-players-tracker.enabled' is 'true', wi
 
 And after an operator issuing '/wp tp offline', the record will be changed, then when the player join the game, they will be teleported to the new position. The player may also get teleported for several times, but it's now according to 'offline-players-tracker.teleport-times.position-**changed**'.
 
-In some old versions, you should install the plugin in advance to for fear that some players may not be tracked (because you haven't install the plugin when they that time) and won't be teleported when using '/wp tp offline'. But now the command '/wp tp untracked' was provided, you can teleport those players and make them tracked.
+For some old versions, you should install the plugin in advance for fear that some players may not be tracked (because you haven't install the plugin that time) and won't be teleported when using '/wp tp offline'. But now the command '/wp tp untracked' was provided, you can teleport those players and make them tracked.
 
 If you don't understand what 'teleport-times' is designed for, just read on.
 
