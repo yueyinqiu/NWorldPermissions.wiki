@@ -1,0 +1,1 @@
+The plugin can teleport a player when respawn.
