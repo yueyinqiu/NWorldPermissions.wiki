@@ -8,6 +8,7 @@ You may read them in turn.
 - [Commands and Permissions](./Commands-and-Permissions)
 - [Marks](./Marks)
 - [Offline Players Tracker](./Offline-Players-Tracker)
+- [Teleport When Respawn](./Teleport-When-Respawn)
 - [Update Checker](./Update-Checker)
 - [Translation](./Translation)
 
