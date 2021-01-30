@@ -6,4 +6,4 @@ It can be configured in section `teleport-when-respawn` of `config.yml`.
 
 If `no-permission-only` is set to `true`, it will only teleport the players without the permission to the respawning world. If `false`, all the players will be teleported to the mark, even if the player is a operator.
 
-New players will also be regarded as a respawning player. Whether a player is a new player is determined by the offline player tracker's records, so if you closed the tracker, everyone joins the game will be treated as existing player.
+New players will also be regarded as a respawning player. Whether a player is a new player is determined by the offline player tracker's records, so if the tracker is closed, everyone joins the game will be treated as existing player.
